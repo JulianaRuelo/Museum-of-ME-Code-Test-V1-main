@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="1S5Aaj-zzPDpEG7z5AT2OCY_iF1zQOqZL">
+	<name>Museum of ME - Places I Go Map</name>
+	<visibility>0</visibility>
+	<gx:CascadingStyle kml:id="__managed_style_2E8DC53CA63B613A8D53">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_10444CBDB73B613A8D53">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_02474D84883B613A8D53">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_10444CBDB73B613A8D53</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2E8DC53CA63B613A8D53</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0E7A58CB623ADB40563C">
+		<name>University</name>
+		<LookAt>
+			<longitude>-112.8604322114283</longitude>
+			<latitude>49.67914982961865</latitude>
+			<altitude>878.2470184275028</altitude>
+			<heading>66.21081638889255</heading>
+			<tilt>52.26730298900046</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>514.1798836465024</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02474D84883B613A8D53</styleUrl>
+		<Point>
+			<coordinates>-112.8593280786852,49.67789661253259,881.8392525454047</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F9B1826263ADB414EC1">
+		<name>Dorm</name>
+		<LookAt>
+			<longitude>-112.8617262390105</longitude>
+			<latitude>49.67338065163876</latitude>
+			<altitude>915.1281055705252</altitude>
+			<heading>-168.4241718559139</heading>
+			<tilt>53.25838305020802</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>101.6516662992945</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02474D84883B613A8D53</styleUrl>
+		<Point>
+			<coordinates>-112.8617643145731,49.67312135393528,914.5441211572841</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03167929C33ADB4238D1">
+		<name>Sophia &amp; Megan&apos;s Dorm</name>
+		<LookAt>
+			<longitude>-112.8631823494837</longitude>
+			<latitude>49.67444356843039</latitude>
+			<altitude>914.1338743369242</altitude>
+			<heading>-19.98631687328148</heading>
+			<tilt>39.91855060358569</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>121.3324844212548</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02474D84883B613A8D53</styleUrl>
+		<Point>
+			<coordinates>-112.8631895782834,49.67455303204498,913.5551592668673</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

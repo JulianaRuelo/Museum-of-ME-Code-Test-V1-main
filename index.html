@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Museum of ME</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+        <!-- put the font fam in here! 
+             use embed code from google fonts
+            (when you're not self-hosting fonts)-->
+    </head>
+    <body>
+        <header>
+            <a href="index.html" class="logo">
+                <span class="logo-sm">Museum of</span> 
+                <span class="logo-lg">ME</span></a>
+
+        <nav>
+            <ul class="primary-nav">
+                <li><a href="currentStats.html">Current Stats</a></li>
+                <li><a href="archive.html">Archive</a></li>
+                <li><a href="logs.html">Logs</a></li>
+            </ul>
+        </nav>
+        </header>
+
+        
+        
+        <!-- Things I Use -->
+        <section class="purple-bg">
+            <div class="wrapper">
+                <h1>Things I Use</h1>
+                    <div class="grid-parent-slider">
+                    <div>
+                        <model-viewer src="assets/scrunchie.glb"auto-rotate camera-controls></model-viewer>
+                    </div>
+                    <div>
+                        <p>A purple, blue, and white tie-dye patterned scrunchie. 
+                        It conveniently holds my hair together. 
+                        Perfect for making sure I dont accidentally 
+                        eat my hair during windy days in Lethbridge.</p>
+                        <a href="#" class="button">Button</a>
+                    </div>
+                    </div>
+            </div>
+
+                <!-- FAN PARAGRAPH & MODEL VIEWER
+                    <model-viewer src="assets/fan.glb"auto-rotate camera-controls></model-viewer>
+                    <p>A pink folding fan. It helps regulate my irregular 
+                    body temperature. Truly a lifesaver on scorching
+                    days or when I need to cool down after running to classes.</p>
+                <a href="#">button</a> -->
+            
+        </section>
+
+        <!-- People I See -->
+        <section class="pink-bg">
+            <div class="wrapper">
+            <h1>People I See</h1>
+
+            <div class="grid-parent-5">
+                    <img src="images/evie.png" alt="Evie avatar icon">
+                    <img src="images/ren.png" alt="Ren avatar icon">
+                    <img src="images/jin.png" alt="Jin avatar icon">
+                    <img src="images/sophia.png" alt="Sophia avatar icon">
+                    <img src="images/megan.png" alt="Megan avatar icon">
+            </div>
+
+            <div class="grid-parent-5">
+                <h2>Evie</h2>
+                <h2>Ren</h2>
+                <h2>Jin</h2>
+                <h2>Sophia</h2>
+                <h2>Megan</h2>
+            </div>
+
+            <div class="grid-parent-5">
+                <img src="assets/20percentBar.png" alt="Evie percentage seen">
+                <img src="assets/20percentBar.png" alt="Ren percentage seen">
+                <img src="assets/10percentBar.png" alt="Jin percentage seen">
+                <img src="assets/30percentBar.png" alt="Sophia percentage seen">
+                <img src="assets/20percentBar.png" alt="Megan percentage seen">
+            </div>
+
+            <div class="grid-parent-5">
+                <p>20%</p>
+                <p>20%</p>
+                <p>10%</p>
+                <p>30%</p>
+                <p>20%</p>
+            </div>
+
+            </div>
+        </section>
+
+        <!-- Places I Go -->
+        <section class="yellow-bg">
+            <div class = wrapper>
+            <h1>Places I Go</h1>
+            <iframe src="https://www.google.com/maps/d/embed?mid=1_RiyWJDZ6qHf-eLijYjO8pipO8WWyfs&ehbc=2E312F"></iframe>
+        </div>
+        </section>
+
+        <!-- Things I Hear -->
+        <section class="green-bg">
+            <div class = wrapper>
+                <h1>Things I Hear</h1>
+                
+            <div class="grid-parent-4">
+
+                <div>
+                    <a class="audiocard">
+                        <span><img src="assets/doorWav.svg"></span>
+                        <h2>*door unlocking*</h2>
+                        <span><audio controls>
+                        <source src="assets/door_sound.mp3"
+                        type="audio/mp3"></span>
+                    </a>
+                    
+                </div>
+                
+                <div>
+                    <a class="audiocard">
+                        <span><img src="assets/faucetWav.svg"></span>
+                        <h2>*faucet running*</h2>
+                        <span><audio controls>
+                        <source src="assets/faucet_sound.mp3"
+                        type="audio/mp3"></span>
+                    </a>
+                </div>
+                
+                <div>
+                    <a class="audiocard">
+                        <span><img src="assets/bagWav.svg"></span>
+                        <h2>*bag zipping*</h2>
+                       <span><audio controls>
+                        <source src="assets/zipper_sound.mp3"
+                        type="audio/mp3"></span> 
+                    </a>
+                </div>
+                
+                <div>
+                    <a class="audiocard">
+                        <span><img src="assets/blindsWav.svg"></span>
+                        <h2>*drawing the blinds*</h2>
+                        <span><audio controls>
+                        <source src="assets/blinds_sound.mp3"
+                        type="audio/mp3"></span>
+                    </a>  
+                </div>
+
+            </div>
+            </div>
+        </section>
+        <!-- smth about media queries?? idk -->
+
+        <footer>Museum of ME | Juliana Ruelo 2025</footer>
+    </body>
+
+</html>
